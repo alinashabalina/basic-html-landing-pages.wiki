@@ -1,1 +1,1 @@
-Welcome to the landing_pages wiki!
+The info about the designs 
